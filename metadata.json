@@ -1,0 +1,6 @@
+{
+  "name": "학급 팀 빌딩 협업기",
+  "description": "스마트 랜덤 모둠 편성, R&R 역할 분담, 태스크 칸반 보드, 상호 피드백 박스, 그리고 프로젝트 마일스톤 진척률 시각화까지 결합된 올인원 클래스 협업 솔루션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
